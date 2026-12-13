@@ -7,8 +7,8 @@
   "use strict";
 
   /* ---------------- Countdown ---------------- */
-  // December 14, 2026 at 00:00 in the visitor's local time.
-  const TARGET = new Date(2026, 11, 14, 0, 0, 0).getTime();
+  // December 13, 2026 at 00:00 in the visitor's local time.
+  const TARGET = new Date(2026, 11, 13, 0, 0, 0).getTime();
 
   const el = {
     countdown: document.getElementById("countdown"),
@@ -365,7 +365,7 @@
     shareBtn.addEventListener("click", async () => {
       const shareData = {
         title: "Happy 13th Birthday, Abdullahi Bibi Farouk 🎉",
-        text: "Officially a teenager! December 14, 2026 — come and leave him a birthday wish.",
+        text: "Officially a teenager! December 13, 2026 — come and leave him a birthday wish.",
         url: window.location.href,
       };
 
